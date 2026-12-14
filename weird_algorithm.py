@@ -10,8 +10,11 @@ def weird_algorithm():
     n = int(input())
     x = n
     
-    while x != 1:
+    while True:
         print(x, end=" ")
+
+        if x == 1:
+            break
 
         rm = x % 2
 
@@ -19,7 +22,5 @@ def weird_algorithm():
             x = x // 2
         else:
             x = x * 3 + 1
-
-    print(1, end=" ")
 
 weird_algorithm()
