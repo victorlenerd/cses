@@ -4,7 +4,6 @@
 # While x != 1
 # If the number is odd apply odd rules X
 # If the number is even apply even rules to X
-# 
 
 
 def weird_algorithm():
@@ -21,5 +20,6 @@ def weird_algorithm():
         else:
             x = x * 3 + 1
 
+    print(1, end=" ")
 
 weird_algorithm()
